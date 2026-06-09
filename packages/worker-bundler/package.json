@@ -9,6 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/cloudflare/agents.git"
   },
+  "homepage": "https://github.com/cloudflare/agents/tree/main/packages/worker-bundler#readme",
   "author": "Cloudflare Inc.",
   "bugs": {
     "url": "https://github.com/cloudflare/agents/issues"
