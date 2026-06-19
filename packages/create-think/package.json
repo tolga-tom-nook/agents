@@ -18,6 +18,7 @@
     "type": "git",
     "url": "git+https://github.com/cloudflare/agents.git"
   },
+  "homepage": "https://github.com/cloudflare/agents/tree/main/packages/create-think#readme",
   "bugs": {
     "url": "https://github.com/cloudflare/agents/issues"
   },
