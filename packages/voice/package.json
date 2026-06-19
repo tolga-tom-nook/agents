@@ -10,6 +10,7 @@
   "bugs": {
     "url": "https://github.com/cloudflare/agents/issues"
   },
+  "homepage": "https://github.com/cloudflare/agents/tree/main/packages/voice#readme",
   "peerDependencies": {
     "agents": ">=0.16.0 <1.0.0",
     "partysocket": "^1.0.0",
