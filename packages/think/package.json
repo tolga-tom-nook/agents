@@ -16,6 +16,7 @@
     "type": "git",
     "url": "git+https://github.com/cloudflare/agents.git"
   },
+  "homepage": "https://github.com/cloudflare/agents/tree/main/packages/think#readme",
   "author": "Cloudflare Inc.",
   "bugs": {
     "url": "https://github.com/cloudflare/agents/issues"
